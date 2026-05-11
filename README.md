@@ -40,7 +40,7 @@ Requires endcord-vim.
 Each extension follows the same pattern — copy the `.py` file into your endcord extensions directory:
 
 ```
-~/.local/share/endcord/Extensions/<extension_name>/<extension_name>.py
+~/.config/endcord/Extensions/<extension_name>/<extension_name>.py
 ```
 
 See each repo's README for extension-specific setup.
