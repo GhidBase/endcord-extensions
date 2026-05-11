@@ -28,6 +28,13 @@ Fixes gateway stability issues in endcord.
 
 ---
 
+### [endcord-notifications](https://github.com/GhidBase/endcord-notifications)
+Browse channels and DMs with mentions or unread messages. Press `B` in vim normal mode to open an interactive list, filter by mentions/unreads/DMs, and jump directly to the channel.
+
+Requires endcord-vim.
+
+---
+
 ## Installation
 
 Each extension follows the same pattern — copy the `.py` file into your endcord extensions directory:
